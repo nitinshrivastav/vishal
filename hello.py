@@ -1,1 +1,2 @@
-#testing code
+print('hello')
+print('bye')
